@@ -1,0 +1,3 @@
+C:/Users/nikol/CLionProjects/UDF 2/cmake-build-debug/CMakeFiles/UDF_2.dir
+C:/Users/nikol/CLionProjects/UDF 2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/nikol/CLionProjects/UDF 2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
